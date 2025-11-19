@@ -1,0 +1,7 @@
+Timestamp: 2025-11-19T13:20:01.921154
+Random source: https://apnews.com
+Script directory: /Users/filipbydzovsky/Desktop/Filip_2025_11_19
+Python executable: /Users/filipbydzovsky/Desktop/Filip_2025_11_19/venv/bin/python
+Python version: 3.14.0 (v3.14.0:ebf955df7a8, Oct  7 2025, 08:20:14) [Clang 16.0.0 (clang-1600.0.26.6)]
+Public IP: Unknown
+Local IP: 172.16.2.94
